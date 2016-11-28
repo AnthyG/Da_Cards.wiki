@@ -1,3 +1,3 @@
 ##Welcome to the Da_Cards wiki!
 
-This wiki will explain what every part of the main code does (main code is only `index.js` and `public/main.js`).
+This wiki will teach you the basics, to (if you want to host it for yourself) set up your own Da_Cards-Server, and of course, to play it!
